@@ -16,7 +16,7 @@ class TestWriterDcatUsSpatial < TestWriterDcatUsParent
       hJsonOut = JSON.parse(metadata[:writerOutput])
       got = hJsonOut['spatial']
 
-      expect = '-120.0,49.0,-140.0,70.0'
+      expect = '-140.0,49.0,-120.0,70.0'
 
       assert_equal expect, got
    end

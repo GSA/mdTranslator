@@ -12,9 +12,9 @@ module ADIWG
 
                   if boundingBox
                     return [
-                      boundingBox[:eastLongitude],
-                      boundingBox[:southLatitude],
                       boundingBox[:westLongitude],
+                      boundingBox[:southLatitude],
+                      boundingBox[:eastLongitude],
                       boundingBox[:northLatitude]
                     ].join(',')
                   elsif geographicExtent&.dig(:geographicElement, 0, :type) == 'point'

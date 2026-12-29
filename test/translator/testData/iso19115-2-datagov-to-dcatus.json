@@ -53,7 +53,7 @@
   ],
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "rights": "access constraint, classification, restricted",
-  "spatial": "-74.0,24.0,-166.0,71.0",
+  "spatial": "-166.0,24.0,-74.0,71.0",
   "temporal": "2017-12-01T00:00:00+00:00/2023-12-01T00:00:00+00:00",
   "issued": "2017-01-01T00:00:00+00:00",
   "accrualPeriodicity": "R/P1M",
