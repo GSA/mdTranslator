@@ -169,7 +169,7 @@ class TestIso191153DcatusTranslation < Minitest::Test
     dcatusNS = ADIWG::Mdtranslator::Writers::Dcat_us::Spatial
     res = dcatusNS.build(@@intMetadata)
 
-    expected = '-83.0573307815185,41.7553570685206,-96.8589114267623,48.7289513243629'
+    expected = '-96.8589114267623,41.7553570685206,-83.0573307815185,48.7289513243629'
     assert_equal(expected, res)
   end
 
